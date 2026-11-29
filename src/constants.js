@@ -184,6 +184,21 @@ export const projects = [
     isOpenSource: true
   },
   {
+    id: "equipment-mcp",
+    title: "Equipment-MCP - IT Equipment Request Handler",
+    description:
+      "Built during Forward Deployed Engineer training at Coforge. An internal IT equipment request handler whose MCP server exposes employee records, policy limits, eligibility checks, and human review.",
+    technologies: ["Python", "MCP", "Microsoft Foundry", "SQLite", "Docker"],
+    highlights: [
+      "An agent investigates a natural-language request over Streamable HTTP, drafts a response, and reflects on it against the verified eligibility decision and any review receipt. Refinement runs without tools, and after three unsuccessful rewrites the agent returns that decision.",
+      "An evaluation framework grades 25 ReAct-loop eval cases, covering the ReAct and Self-Refine loops, with judge logic that records a passed flag and evidence for accuracy, grounding, and each case rubric. A local results viewer reads the JSONL traces, and Foundry error-handling tests cover Foundry error scenarios.",
+      "GitHub Actions runs ruff, ty, and pytest on Python 3.12, and Docker Compose runs pytest with networking disabled. A quickstart MCP client and server calls add(2, 3) over Streamable HTTP. The agent rejects ambiguous model actions and bounds MCP tool discovery."
+    ],
+    demoUrl: "#",
+    githubUrl: "https://github.com/devangb3/Equipment-MCP",
+    isOpenSource: true
+  },
+  {
     id: "lh-multimodal-svc",
     title: "Emotion-Aware Feedback System for Public Speaking",
     description:
@@ -692,6 +707,7 @@ export const projectCategoryById = {
   "orbit-air-baggage-desk": "Backend & Distributed Systems",
   "inventory-management-system": "Backend & Distributed Systems",
   "continual-harness": "Evaluation & Benchmarks",
+  "equipment-mcp": "AI Systems",
   "lh-multimodal-svc": "AI Systems",
   "gitartha-engine": "Backend & Distributed Systems",
   "gemini-hardwarebench": "Evaluation & Benchmarks",
