@@ -184,6 +184,21 @@ export const projects = [
     isOpenSource: true
   },
   {
+    id: "underwriting-agent",
+    title: "Underwriting-Agent - Restaurant Fire Underwriting Pipeline",
+    description:
+      "Built during Forward Deployed Engineer training at Coforge. A four-agent pipeline for restaurant fire underwriting applications that checks claims against mock evidence servers over MCP, scores the retrieved evidence with rubric R1, applies a chosen as-of date, and stops for human review when a stage fails.",
+    technologies: ["Python", "OpenRouter", "MCP", "Docker Compose", "Phoenix", "uv"],
+    highlights: [
+      "Passes each application through intake, enrichment, risk scoring, and recommendation. Enrichment checks claims against dated inspection, contractor, and carrier records from mock MCP servers.",
+      "Scores opened records with rubric R1 and lists findings for cooking, suppression, exhaust, and losses, each with cited records and any missing evidence. Recommendation drafts and reviews a P1 decision, and a failed stage stops the case for human review.",
+      "Docker Compose starts the web intake workspace and the evidence MCP server. Reviews use an as-of date, and host commands export model calls, tool calls, token counts, and OpenRouter costs to local Phoenix."
+    ],
+    demoUrl: "#",
+    githubUrl: "https://github.com/devangb3/Underwriting-Agent",
+    isOpenSource: true
+  },
+  {
     id: "lh-multimodal-svc",
     title: "Emotion-Aware Feedback System for Public Speaking",
     description:
@@ -692,6 +707,7 @@ export const projectCategoryById = {
   "orbit-air-baggage-desk": "Backend & Distributed Systems",
   "inventory-management-system": "Backend & Distributed Systems",
   "continual-harness": "Evaluation & Benchmarks",
+  "underwriting-agent": "AI Systems",
   "lh-multimodal-svc": "AI Systems",
   "gitartha-engine": "Backend & Distributed Systems",
   "gemini-hardwarebench": "Evaluation & Benchmarks",
